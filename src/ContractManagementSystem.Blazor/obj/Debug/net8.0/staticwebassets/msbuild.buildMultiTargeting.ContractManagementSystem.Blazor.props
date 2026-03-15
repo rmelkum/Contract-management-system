@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/ContractManagementSystem.Blazor.props" />
-</Project>

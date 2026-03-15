@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/ContractManagementSystem.Api.props" />
-</Project>

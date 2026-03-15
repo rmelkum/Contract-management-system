@@ -1,0 +1,43 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+
+# Environment files
+.env
+
+# Secrets / local config
+appsettings.Development.json
+appsettings.Local.json
+
+# Node modules
+node_modules/
+
+# Blazor build cache
+wwwroot/_framework/
+
+# Test results
+TestResults/
+
+# Publish output
+publish/
