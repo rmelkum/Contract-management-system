@@ -1,0 +1,60 @@
+@page "/companies"
+@layout ContractManagementSystem.Blazor.Components.Layout.DashboardLayout
+@using ContractManagementSystem.Blazor.Dtos
+@using ContractManagementSystem.Blazor.Interfaces
+@inject ICompanyApiService CompanyApiService
+
+
+<MudText Typo="Typo.h4" Class="mb-2">Companies</MudText>
+
+<MudText Typo="Typo.body1" Class="mb-4">
+    Manage company information here.
+</MudText>
+
+<MudPaper Class="pa-4">
+    <MudText Typo="Typo.h6" Class="mb-3">Company List</MudText>
+
+    @if (!string.IsNullOrWhiteSpace(errorMessage))
+    {
+        <MudAlert Severity="Severity.Error" Class="mb-3">
+            @errorMessage
+        </MudAlert>
+    }
+    <MudTable Items="@allCompanies.companies">
+        <HeaderContent>
+            <MudTh>Id</MudTh>
+            <MudTh>Name</MudTh>
+            <MudTh>Email</MudTh>
+            <MudTh>Phone Number</MudTh>
+            <MudTh>Actions</MudTh>
+        </HeaderContent>
+
+        <RowTemplate>
+            <MudTd>@context.Id</MudTd>
+            <MudTd>@context.Name</MudTd>
+            <MudTd>@context.Email</MudTd>
+            <MudTd>@context.PhoneNumber</MudTd>
+            <MudTd>
+                <MudButton Size="Size.Small" Variant="Variant.Text">Edit</MudButton>
+                <MudButton Size="Size.Small" Variant="Variant.Text" Color="Color.Error">Delete</MudButton>
+            </MudTd>
+        </RowTemplate>
+    </MudTable>
+</MudPaper>
+
+@code {
+    private GetAllCompanyResponseDto allCompanies = new();
+    private string? errorMessage;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            allCompanies = await CompanyApiService.GetAllCompanies();
+        }
+        catch (Exception ex)
+        {
+            errorMessage = ex.ToString();
+        }
+    }
+}

@@ -1,0 +1,15 @@
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/bin/Debug/net8.0/ContractManagementSystem.Application.deps.json
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/bin/Debug/net8.0/ContractManagementSystem.Application.dll
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/bin/Debug/net8.0/ContractManagementSystem.Application.pdb
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/bin/Debug/net8.0/ContractManagementSystem.Domain.dll
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/bin/Debug/net8.0/ContractManagementSystem.Domain.pdb
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/ContractManagementSystem.Application.csproj.AssemblyReference.cache
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/ContractManagementSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/ContractManagementSystem.Application.AssemblyInfoInputs.cache
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/ContractManagementSystem.Application.AssemblyInfo.cs
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/ContractManagementSystem.Application.csproj.CoreCompileInputs.cache
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/Contract.56878A3D.Up2Date
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/ContractManagementSystem.Application.dll
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/refint/ContractManagementSystem.Application.dll
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/ContractManagementSystem.Application.pdb
+/Users/melkumyanruben/Desktop/ContractManagementSystem.Clean/src/ContractManagementSystem.Application/obj/Debug/net8.0/ref/ContractManagementSystem.Application.dll

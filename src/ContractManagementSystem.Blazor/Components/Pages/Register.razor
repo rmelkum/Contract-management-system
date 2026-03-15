@@ -1,0 +1,96 @@
+@page "/register"
+
+<MudContainer MaxWidth="MaxWidth.Small" Class="mt-8">
+    <MudPaper Class="pa-6">
+        <MudText Typo="Typo.h3" Class="mb-4">Register</MudText>
+
+        <MudText Typo="Typo.h6" Class="mb-2">Company Information</MudText>
+
+        <MudTextField Label="Company Name"
+                      Variant="Variant.Outlined"
+                      @bind-Value="registerRequest.Company.Name"
+                      Class="mb-3" 
+                      AutoComplete="off"/>
+
+        <MudTextField Label="Company Email"
+                      Variant="Variant.Outlined"
+                      @bind-Value="registerRequest.Company.Email"
+                      Class="mb-3" />
+
+        <MudTextField Label="Phone Number"
+                      Variant="Variant.Outlined"
+                      @bind-Value="registerRequest.Company.PhoneNumber"
+                      Class="mb-4" />
+
+        <MudDivider Class="mb-4" />
+
+        <MudText Typo="Typo.h6" Class="mb-2">Employee Information</MudText>
+
+        <MudTextField Label="First Name"
+                      Variant="Variant.Outlined"
+                      @bind-Value="registerRequest.Employee.Firstname"
+                      Class="mb-3" />
+
+        <MudTextField Label="Last Name"
+                      Variant="Variant.Outlined"
+                      @bind-Value="registerRequest.Employee.Lastname"
+                      Class="mb-4" />
+
+        <MudDivider Class="mb-4" />
+
+        <MudText Typo="Typo.h6" Class="mb-2">Login Information</MudText>
+
+        <MudTextField Label="Username"
+                      Variant="Variant.Outlined"
+                      @bind-Value="registerRequest.Login.Username"
+                      Class="mb-3" />
+
+        <MudTextField Label="Password"
+                      Variant="Variant.Outlined"
+                      InputType="InputType.Password"
+                      @bind-Value="registerRequest.Login.Password"
+                      Class="mb-4" />
+
+        <MudButton Variant="Variant.Filled"
+               FullWidth="true"
+               Color="Color.Primary">
+        Register
+        </MudButton>
+    </MudPaper>
+</MudContainer>
+
+<MudButton Variant="Variant.Filled"
+    Color="Color.Primary"
+    Href = "/">
+    Back
+</MudButton>
+
+@code {
+    private RegisterRequest registerRequest = new();
+
+    public class RegisterRequest
+    {
+        public CompanyRequest Company { get; set; } = new();
+        public EmployeeRequest Employee { get; set; } = new();
+        public LoginRequest Login { get; set; } = new();
+    }
+
+    public class CompanyRequest
+    {
+        public string Name { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public string PhoneNumber { get; set; } = string.Empty;
+    }
+
+    public class EmployeeRequest
+    {
+        public string Firstname { get; set; } = string.Empty;
+        public string Lastname { get; set; } = string.Empty;
+    }
+
+    public class LoginRequest
+    {
+        public string Username { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+    }
+}

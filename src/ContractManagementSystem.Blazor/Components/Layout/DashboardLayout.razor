@@ -1,0 +1,51 @@
+@inherits LayoutComponentBase
+
+<MudThemeProvider />
+<MudDialogProvider />
+<MudSnackbarProvider />
+<MudPopoverProvider />
+
+<MudLayout>
+    <MudAppBar Elevation="1">
+        <MudText Typo="Typo.h6">Contract Management System</MudText>
+    </MudAppBar>
+
+    <MudDrawer Open="true" Elevation="1" ClipMode="DrawerClipMode.Always">
+        <MudNavMenu>
+            <MudNavLink Href="/dashboard" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Email" Color ="Color.Primary">
+                Dashboard
+            </MudNavLink>
+
+            <MudNavLink Href="/companies" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Dashboard">
+                Companies
+            </MudNavLink>
+
+            <MudNavLink Href="/employee" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.People">
+                Employees
+            </MudNavLink>
+
+            <MudNavLink Href="/contract" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Description">
+                Contracts
+            </MudNavLink>
+        </MudNavMenu>
+    </MudDrawer>
+
+    <MudMainContent Class="pa-4">
+        @Body
+    </MudMainContent>
+</MudLayout>
+
+<MudAppBar Elevation="1" Class="px-4">
+    <MudText Typo="Typo.h6">Contract Management System</MudText>
+
+    <MudSpacer />
+
+    <MudIconButton Icon="@Icons.Material.Filled.Notifications"
+                   Color="Color.Inherit"
+                   Class="mr-2" />
+
+    <MudAvatar Size="Size.Medium"
+               Color="Color.Primary">
+        RM
+    </MudAvatar>
+</MudAppBar>

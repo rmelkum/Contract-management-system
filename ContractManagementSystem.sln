@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{63509C9F-AAD4-4354-AC4E-DA4D6B0FB190}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContractManagementSystem.Api", "src\ContractManagementSystem.Api\ContractManagementSystem.Api.csproj", "{169BD583-E136-4C19-A298-27DC1DCAC7C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContractManagementSystem.Application", "src\ContractManagementSystem.Application\ContractManagementSystem.Application.csproj", "{73712EE8-EB76-4AC9-8E01-CE6512C877F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContractManagementSystem.Domain", "src\ContractManagementSystem.Domain\ContractManagementSystem.Domain.csproj", "{43D3D1D4-C29E-4E4A-AB5D-497111FA0C40}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContractManagementSystem.Infrastructure", "src\ContractManagementSystem.Infrastructure\ContractManagementSystem.Infrastructure.csproj", "{43ACD3E0-5FD6-4596-A660-CDC51EF573F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContractManagementSystem.Blazor", "src\ContractManagementSystem.Blazor\ContractManagementSystem.Blazor.csproj", "{C4A42079-2D9F-4FC8-B1B4-FBF4736FFF48}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{169BD583-E136-4C19-A298-27DC1DCAC7C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BD583-E136-4C19-A298-27DC1DCAC7C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BD583-E136-4C19-A298-27DC1DCAC7C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BD583-E136-4C19-A298-27DC1DCAC7C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73712EE8-EB76-4AC9-8E01-CE6512C877F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73712EE8-EB76-4AC9-8E01-CE6512C877F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73712EE8-EB76-4AC9-8E01-CE6512C877F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73712EE8-EB76-4AC9-8E01-CE6512C877F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43D3D1D4-C29E-4E4A-AB5D-497111FA0C40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43D3D1D4-C29E-4E4A-AB5D-497111FA0C40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43D3D1D4-C29E-4E4A-AB5D-497111FA0C40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43D3D1D4-C29E-4E4A-AB5D-497111FA0C40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43ACD3E0-5FD6-4596-A660-CDC51EF573F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43ACD3E0-5FD6-4596-A660-CDC51EF573F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43ACD3E0-5FD6-4596-A660-CDC51EF573F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43ACD3E0-5FD6-4596-A660-CDC51EF573F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4A42079-2D9F-4FC8-B1B4-FBF4736FFF48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4A42079-2D9F-4FC8-B1B4-FBF4736FFF48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4A42079-2D9F-4FC8-B1B4-FBF4736FFF48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4A42079-2D9F-4FC8-B1B4-FBF4736FFF48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{169BD583-E136-4C19-A298-27DC1DCAC7C1} = {63509C9F-AAD4-4354-AC4E-DA4D6B0FB190}
+		{73712EE8-EB76-4AC9-8E01-CE6512C877F2} = {63509C9F-AAD4-4354-AC4E-DA4D6B0FB190}
+		{43D3D1D4-C29E-4E4A-AB5D-497111FA0C40} = {63509C9F-AAD4-4354-AC4E-DA4D6B0FB190}
+		{43ACD3E0-5FD6-4596-A660-CDC51EF573F4} = {63509C9F-AAD4-4354-AC4E-DA4D6B0FB190}
+		{C4A42079-2D9F-4FC8-B1B4-FBF4736FFF48} = {63509C9F-AAD4-4354-AC4E-DA4D6B0FB190}
+	EndGlobalSection
+EndGlobal
